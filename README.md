@@ -5,7 +5,11 @@ Was initially going to be a genre sorter but after attending discussion a popula
 - Create venv  
 - input dataset.csv into folder  
   - Data set can be found at https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset/data   
-- run milestone2.ipynb in jupyter lab  
+- run  
+  -python -m venv venv
+venv\Scripts\activate        # Windows (macOS/Linux: source venv/bin/activate)
+pip install -r requirements.txt
+jupyter lab   
 
 ## Requirments
 pandas    
